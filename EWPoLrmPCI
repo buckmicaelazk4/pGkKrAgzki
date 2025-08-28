@@ -1,0 +1,20 @@
+#include <iostream>
+#include <cstdlib>
+
+int main() {
+   int randomNumber = rand() % 100 + 1;
+
+   if (randomNumber % 2 == 0) {
+       std::cout << "The random number is even." << std::endl;
+   } else {
+       std::cout << "The random number is odd." << std::endl;
+   }
+
+   for (int i = 1; i <= randomNumber; i++) {
+       if (randomNumber % i == 0) {
+           std::cout << i << " is a factor of the random number." << std::endl;
+       }
+   }
+
+   return 0;
+}
